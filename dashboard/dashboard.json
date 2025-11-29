@@ -1,0 +1,2540 @@
+{
+  "url": "http://localhost:3000/dashboard/2-supply-chain-monitoring-dashboard",
+  "entityName": "dashboard",
+  "browserInfo": {
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+    "language": "en-US",
+    "browserName": "Chrome",
+    "browserVersion": "142.0.0.0",
+    "platform": "desktop",
+    "os": "Windows",
+    "osVersion": "NT 10.0"
+  },
+  "reporter": {
+    "name": "Lintong Lumbantoruan",
+    "email": "lintonglumbantoruan25@gmail.com"
+  },
+  "entityInfo": [
+    {
+      "description": "Overview of sample data and hypothetical sales",
+      "archived": false,
+      "view_count": 0,
+      "collection_position": 2,
+      "dependency_analysis_version": 0,
+      "creator": {
+        "email": "internal@metabase.com",
+        "first_name": "Metabase",
+        "last_login": null,
+        "is_qbnewb": true,
+        "is_superuser": false,
+        "id": 13371338,
+        "last_name": "Internal",
+        "tenant_id": null,
+        "date_joined": "2025-11-28T15:53:34.437696Z",
+        "common_name": "Metabase Internal"
+      },
+      "initially_published_at": null,
+      "enable_embedding": false,
+      "collection_id": 2,
+      "show_in_getting_started": false,
+      "name": "E-commerce Insights",
+      "width": "fixed",
+      "caveats": null,
+      "creator_id": 13371338,
+      "updated_at": "2025-11-28T15:53:34.684555Z",
+      "made_public_by_id": null,
+      "embedding_params": null,
+      "cache_ttl": null,
+      "id": 1,
+      "last_viewed_at": "2025-11-28T15:53:34.684555Z",
+      "position": null,
+      "archived_directly": false,
+      "entity_id": "xBLdW9FsgRuB2HGhWiBa_",
+      "parameters": [
+        {
+          "id": "81cd957",
+          "name": "Date Range",
+          "required": false,
+          "sectionId": "date",
+          "slug": "date_range",
+          "type": "date/all-options"
+        },
+        {
+          "id": "efd919c7",
+          "name": "Date Grouping",
+          "sectionId": "temporal-unit",
+          "slug": "date_grouping",
+          "type": "temporal-unit"
+        },
+        {
+          "default": [
+            "Doohickey",
+            "Gizmo",
+            "Gadget",
+            "Widget"
+          ],
+          "id": "9d9cddd4",
+          "name": "Product Category",
+          "required": true,
+          "sectionId": "string",
+          "slug": "product_category",
+          "type": "string/="
+        },
+        {
+          "id": "1ebab259",
+          "isMultiSelect": false,
+          "name": "Vendor",
+          "sectionId": "string",
+          "slug": "vendor",
+          "type": "string/="
+        }
+      ],
+      "auto_apply_filters": true,
+      "created_at": "2025-11-28T15:53:34.684555Z",
+      "public_uuid": null,
+      "points_of_interest": null
+    },
+    {
+      "description": null,
+      "archived": false,
+      "view_count": 27,
+      "collection_position": null,
+      "dependency_analysis_version": 0,
+      "creator": {
+        "email": "lintonglumbantoruan25@gmail.com",
+        "first_name": "Lintong",
+        "last_login": "2025-11-28T15:54:40.30127Z",
+        "is_qbnewb": false,
+        "is_superuser": true,
+        "id": 1,
+        "last_name": "Lumbantoruan",
+        "tenant_id": null,
+        "date_joined": "2025-11-28T15:54:40.22486Z",
+        "common_name": "Lintong Lumbantoruan"
+      },
+      "initially_published_at": null,
+      "enable_embedding": false,
+      "collection_id": null,
+      "show_in_getting_started": false,
+      "name": "Supply Chain Monitoring Dashboard",
+      "width": "fixed",
+      "caveats": null,
+      "creator_id": 1,
+      "updated_at": "2025-11-28T16:17:06.172023Z",
+      "made_public_by_id": 1,
+      "embedding_params": null,
+      "cache_ttl": null,
+      "id": 2,
+      "last_viewed_at": "2025-11-28T16:39:08.914427Z",
+      "position": null,
+      "archived_directly": false,
+      "entity_id": "ySt0g8i1GSaK3Qh0HZJNj",
+      "last-edit-info": {
+        "id": 1,
+        "email": "lintonglumbantoruan25@gmail.com",
+        "first_name": "Lintong",
+        "last_name": "Lumbantoruan",
+        "timestamp": "2025-11-28T16:33:31.448199Z"
+      },
+      "parameters": [],
+      "auto_apply_filters": true,
+      "created_at": "2025-11-28T16:04:10.027783Z",
+      "public_uuid": "ee77d766-417a-4d0e-861c-7acc9d6239ad",
+      "points_of_interest": null
+    }
+  ],
+  "frontendErrors": [],
+  "backendErrors": [],
+  "userLogs": [
+    {
+      "timestamp": "2025-11-28T16:41:23.397Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/bug-reporting/details 200 2ms (1 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (9 idle, 0 queued) (153 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:39:32.120Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/pulse 200 0ms (1 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (8 idle, 0 queued) (158 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:39:32.119Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user/recipients 200 1ms (2 DB calls) App DB connections: 0/11 Jetty threads: 7/50 (8 idle, 0 queued) (158 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:39:32.118Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/pulse/form_input 200 0ms (1 DB calls) App DB connections: 1/11 Jetty threads: 6/50 (8 idle, 0 queued) (158 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:39:27.030Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/pulse/form_input 200 1ms (1 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (8 idle, 0 queued) (158 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:39:08.930Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/37/card/40/query 202 [ASYNC: completed] 16ms (12 DB calls) App DB connections: 1/11 Jetty threads: 8/50 (0 idle, 0 queued) (151 total active threads) Queries in flight: 3 (0 queued); postgres DB 2 connections: 0/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:39:08.930Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/36/card/39/query 202 [ASYNC: completed] 16ms (11 DB calls) App DB connections: 4/11 Jetty threads: 4/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 3 (0 queued); postgres DB 2 connections: 0/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:39:08.930Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/39/card/42/query 202 [ASYNC: completed] 16ms (12 DB calls) App DB connections: 4/11 Jetty threads: 4/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 3 (0 queued); postgres DB 2 connections: 0/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:39:08.930Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/38/card/41/query 202 [ASYNC: completed] 16ms (12 DB calls) App DB connections: 0/11 Jetty threads: 8/50 (0 idle, 0 queued) (151 total active threads) Queries in flight: 3 (0 queued); postgres DB 2 connections: 0/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:39:08.914Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/pulse/form_input 200 0ms (1 DB calls) App DB connections: 0/11 Jetty threads: 9/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:39:08.873Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/dashboard/2/query_metadata 200 14ms (12 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:39:08.867Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/dashboard/2 200 9ms (24 DB calls) App DB connections: 1/11 Jetty threads: 6/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:57.239Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/root/items 200 8ms (10 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:57.235Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/root/items 200 5ms (3 DB calls) App DB connections: 1/11 Jetty threads: 6/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:57.232Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/root/dashboard-question-candidates 200 1ms (2 DB calls) App DB connections: 1/11 Jetty threads: 7/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:57.231Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user-key-value/namespace/indicator-menu/key/collection-menu 204 0ms (1 DB calls) App DB connections: 4/11 Jetty threads: 9/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:57.231Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user-key-value/namespace/user_acknowledgement/key/events-menu 204 0ms (1 DB calls) App DB connections: 4/11 Jetty threads: 9/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:46.582Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/search 200 4ms (6 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:43.809Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/activity/recents 200 4ms (9 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:35.280Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2 200 1ms (1 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:34.850Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/schema/public 200 2ms (2 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:34.847Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database 200 1ms (2 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:34.846Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/setting/version-info 204 0ms (0 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:34.788Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/search 200 3ms (4 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:34.786Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/schemas 200 1ms (2 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:34.785Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/root 200 2ms (3 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:34.783Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/bookmark 200 1ms (1 DB calls) App DB connections: 0/11 Jetty threads: 7/50 (0 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:34.783Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/trash 200 2ms (3 DB calls) App DB connections: 1/11 Jetty threads: 9/50 (0 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:34.782Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database 200 1ms (2 DB calls) App DB connections: 0/11 Jetty threads: 8/50 (2 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:34.782Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/tree 200 1ms (4 DB calls) App DB connections: 0/11 Jetty threads: 8/50 (2 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:34.751Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user/current 200 3ms (10 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (2 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:34.742Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/session/properties 200 5ms (13 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (2 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:28.843Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/healthcheck 200 5ms (1 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (2 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:28.839Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/usage_info 200 2ms (3 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (2 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:28.811Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/settings-available 200 1ms (1 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (2 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:28.810Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2 200 1ms (1 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (2 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:21.857Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database 200 1ms (2 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (2 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:11.627Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/setting 200 7ms (16 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (2 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:11.621Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user-key-value/namespace/user_acknowledgement/key/upsell-dev_instances 204 0ms (1 DB calls) App DB connections: 1/11 Jetty threads: 6/50 (2 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:37:19.381Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/36/card/39/query 202 [ASYNC: completed] 11ms (11 DB calls) App DB connections: 1/11 Jetty threads: 4/50 (3 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued); postgres DB 2 connections: 1/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:37:19.380Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/37/card/40/query 202 [ASYNC: completed] 13ms (11 DB calls) App DB connections: 1/11 Jetty threads: 4/50 (3 idle, 0 queued) (150 total active threads) Queries in flight: 2 (0 queued); postgres DB 2 connections: 2/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:37:19.378Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/38/card/41/query 202 [ASYNC: completed] 12ms (12 DB calls) App DB connections: 1/11 Jetty threads: 5/50 (2 idle, 0 queued) (150 total active threads) Queries in flight: 3 (0 queued); postgres DB 2 connections: 1/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:37:19.378Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/39/card/42/query 202 [ASYNC: completed] 12ms (12 DB calls) App DB connections: 1/11 Jetty threads: 7/50 (1 idle, 0 queued) (150 total active threads) Queries in flight: 2 (0 queued); postgres DB 2 connections: 0/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:37:19.368Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/pulse/form_input 200 0ms (1 DB calls) App DB connections: 0/11 Jetty threads: 8/50 (3 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:37:19.327Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/dashboard/2/query_metadata 200 17ms (12 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:37:19.321Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/dashboard/2 200 11ms (24 DB calls) App DB connections: 1/11 Jetty threads: 6/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:37:15.967Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/activity/popular_items 200 4ms (8 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (4 idle, 0 queued) (148 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:37:15.966Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/activity/recents 200 4ms (9 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (4 idle, 0 queued) (148 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:36:17.371Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/pulse/form_input 200 1ms (1 DB calls) App DB connections: 1/11 Jetty threads: 5/50 (6 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:55.944Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/search 200 3ms (5 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (4 idle, 0 queued) (154 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:54.104Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/search 200 6ms (9 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (4 idle, 0 queued) (154 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:53.717Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/search 200 15ms (13 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (4 idle, 0 queued) (154 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:52.753Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/activity/recents 200 4ms (9 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (4 idle, 0 queued) (154 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:46.136Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/activity/recents 200 4ms (9 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (4 idle, 0 queued) (154 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:10.612Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/39/card/42/query 202 [ASYNC: completed] 11ms (12 DB calls) App DB connections: 4/11 Jetty threads: 7/50 (1 idle, 0 queued) (154 total active threads) Queries in flight: 1 (0 queued); postgres DB 2 connections: 3/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:10.612Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/37/card/40/query 202 [ASYNC: completed] 11ms (12 DB calls) App DB connections: 4/11 Jetty threads: 7/50 (1 idle, 0 queued) (154 total active threads) Queries in flight: 1 (0 queued); postgres DB 2 connections: 0/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:10.612Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/36/card/39/query 202 [ASYNC: completed] 11ms (12 DB calls) App DB connections: 5/11 Jetty threads: 7/50 (1 idle, 0 queued) (154 total active threads) Queries in flight: 1 (0 queued); postgres DB 2 connections: 0/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:10.611Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/38/card/41/query 202 [ASYNC: completed] 10ms (12 DB calls) App DB connections: 2/11 Jetty threads: 5/50 (3 idle, 0 queued) (154 total active threads) Queries in flight: 3 (0 queued); postgres DB 2 connections: 0/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:10.601Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/pulse/form_input 200 0ms (1 DB calls) App DB connections: 3/11 Jetty threads: 9/50 (4 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:10.562Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/dashboard/2/query_metadata 200 14ms (12 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (4 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:10.556Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/dashboard/2 200 9ms (24 DB calls) App DB connections: 1/11 Jetty threads: 6/50 (4 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:08.880Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/root/items 200 8ms (10 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (4 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:08.878Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/root/items 200 5ms (3 DB calls) App DB connections: 1/11 Jetty threads: 6/50 (4 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:08.874Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/root/dashboard-question-candidates 200 1ms (2 DB calls) App DB connections: 1/11 Jetty threads: 7/50 (4 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:08.873Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user-key-value/namespace/user_acknowledgement/key/events-menu 204 0ms (1 DB calls) App DB connections: 3/11 Jetty threads: 9/50 (4 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:08.873Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user-key-value/namespace/indicator-menu/key/collection-menu 204 0ms (1 DB calls) App DB connections: 3/11 Jetty threads: 9/50 (4 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:07.354Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2 200 1ms (1 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (4 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:06.917Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/schema/public 200 2ms (2 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (4 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:06.913Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database 200 1ms (2 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (4 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:06.912Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/setting/version-info 204 0ms (0 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (4 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:06.857Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/search 200 3ms (4 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (4 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:06.853Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/schemas 200 1ms (2 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (4 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:06.851Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/bookmark 200 1ms (1 DB calls) App DB connections: 0/11 Jetty threads: 7/50 (2 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:06.850Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/root 200 2ms (3 DB calls) App DB connections: 1/11 Jetty threads: 9/50 (3 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:06.850Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/trash 200 2ms (3 DB calls) App DB connections: 0/11 Jetty threads: 9/50 (3 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:06.850Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/tree 200 2ms (4 DB calls) App DB connections: 1/11 Jetty threads: 9/50 (3 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:06.850Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database 200 1ms (2 DB calls) App DB connections: 0/11 Jetty threads: 8/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:06.821Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user/current 200 4ms (10 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:06.811Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/session/properties 200 5ms (13 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:05.155Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/healthcheck 200 5ms (1 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:05.152Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/usage_info 200 2ms (3 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:05.128Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/settings-available 200 1ms (1 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (4 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:05.127Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2 200 1ms (1 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (4 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:00.686Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database 200 2ms (2 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:57.339Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/schema/public 200 2ms (1 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:57.334Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/schemas 200 3ms (2 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:54.013Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/cache 200 1ms (1 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:53.190Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/permissions/graph/group/2 200 4ms (3 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:53.190Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/permissions/graph/group/1 200 4ms (3 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:50.537Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user 200 2ms (5 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:50.535Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/permissions/membership 200 0ms (1 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:50.524Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/permissions/group 200 2ms (2 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:50.524Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user 200 2ms (2 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:49.773Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database 200 2ms (2 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:19.178Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/setting 200 8ms (16 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (4 idle, 0 queued) (147 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:19.177Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/search 200 3ms (4 DB calls) App DB connections: 1/11 Jetty threads: 6/50 (4 idle, 0 queued) (147 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:19.174Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user-key-value/namespace/user_acknowledgement/key/upsell-dev_instances 204 0ms (1 DB calls) App DB connections: 1/11 Jetty threads: 7/50 (4 idle, 0 queued) (147 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:19.172Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database 200 2ms (2 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (4 idle, 0 queued) (147 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:19.136Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user/current 200 3ms (10 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (4 idle, 0 queued) (147 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:19.127Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/session/properties 200 5ms (13 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (4 idle, 0 queued) (147 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:49.769Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/pulse/form_input 200 1ms (1 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (5 idle, 0 queued) (148 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:38.445Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/36/card/39/query 202 [ASYNC: completed] 12ms (12 DB calls) App DB connections: 4/11 Jetty threads: 5/50 (4 idle, 0 queued) (148 total active threads) Queries in flight: 2 (0 queued); postgres DB 2 connections: 3/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:38.445Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/37/card/40/query 202 [ASYNC: completed] 12ms (12 DB calls) App DB connections: 4/11 Jetty threads: 6/50 (3 idle, 0 queued) (148 total active threads) Queries in flight: 2 (0 queued); postgres DB 2 connections: 0/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:38.445Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/38/card/41/query 202 [ASYNC: completed] 12ms (12 DB calls) App DB connections: 2/11 Jetty threads: 4/50 (5 idle, 0 queued) (148 total active threads) Queries in flight: 3 (0 queued); postgres DB 2 connections: 0/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:38.444Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/39/card/42/query 202 [ASYNC: completed] 11ms (12 DB calls) App DB connections: 1/11 Jetty threads: 4/50 (5 idle, 0 queued) (148 total active threads) Queries in flight: 4 (0 queued); postgres DB 2 connections: 0/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:38.434Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/pulse/form_input 200 1ms (1 DB calls) App DB connections: 5/11 Jetty threads: 9/50 (5 idle, 0 queued) (144 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:38.400Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/dashboard/2/query_metadata 200 16ms (12 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (5 idle, 0 queued) (144 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:38.394Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/dashboard/2 200 11ms (24 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (5 idle, 0 queued) (144 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:37.196Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/root/items 200 7ms (10 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (5 idle, 0 queued) (144 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:37.195Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/root/items 200 6ms (3 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (5 idle, 0 queued) (144 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:37.189Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/root/dashboard-question-candidates 200 2ms (2 DB calls) App DB connections: 1/11 Jetty threads: 7/50 (5 idle, 0 queued) (144 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:37.188Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user-key-value/namespace/indicator-menu/key/collection-menu 204 0ms (1 DB calls) App DB connections: 1/11 Jetty threads: 9/50 (5 idle, 0 queued) (144 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:37.188Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user-key-value/namespace/user_acknowledgement/key/events-menu 204 1ms (1 DB calls) App DB connections: 0/11 Jetty threads: 8/50 (5 idle, 0 queued) (144 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:31.895Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/39/card/42/query 202 [ASYNC: completed] 22ms (16 DB calls) App DB connections: 1/11 Jetty threads: 5/50 (4 idle, 0 queued) (144 total active threads) Queries in flight: 0 (0 queued); postgres DB 2 connections: 0/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:31.893Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/36/card/39/query 202 [ASYNC: completed] 12ms (11 DB calls) App DB connections: 2/11 Jetty threads: 4/50 (5 idle, 0 queued) (144 total active threads) Queries in flight: 2 (0 queued); postgres DB 2 connections: 3/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:31.893Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/37/card/40/query 202 [ASYNC: completed] 19ms (12 DB calls) App DB connections: 4/11 Jetty threads: 5/50 (4 idle, 0 queued) (144 total active threads) Queries in flight: 2 (0 queued); postgres DB 2 connections: 0/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:31.892Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/38/card/41/query 202 [ASYNC: completed] 18ms (12 DB calls) App DB connections: 2/11 Jetty threads: 4/50 (5 idle, 0 queued) (144 total active threads) Queries in flight: 4 (0 queued); postgres DB 2 connections: 2/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:31.882Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/pulse/form_input 200 1ms (1 DB calls) App DB connections: 3/11 Jetty threads: 9/50 (3 idle, 0 queued) (140 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:31.827Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/dashboard/2/query_metadata 200 18ms (24 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (7 idle, 0 queued) (140 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:31.819Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/dashboard/2 200 10ms (10 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (7 idle, 0 queued) (140 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:31.586Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/card/42/query_metadata 200 10ms (21 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (7 idle, 0 queued) (140 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:31.579Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database 200 1ms (2 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (7 idle, 0 queued) (140 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:31.577Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user-key-value/namespace/user_acknowledgement/key/turn_into_model_modal 204 0ms (1 DB calls) App DB connections: 1/11 Jetty threads: 7/50 (6 idle, 0 queued) (140 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:31.505Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/search 200 3ms (4 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (7 idle, 0 queued) (140 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:31.474Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/dashboard/2 200 10ms (24 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (7 idle, 0 queued) (140 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:31.466Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/search 200 3ms (5 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (7 idle, 0 queued) (140 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:31.457Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/card 200 20ms (62 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (7 idle, 0 queued) (140 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:29.143Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/dashboard/2 200 9ms (24 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (7 idle, 0 queued) (140 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:29.096Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/activity/recents 200 3ms (5 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (7 idle, 0 queued) (140 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:14.179Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dataset 202 [ASYNC: completed] 6ms (2 DB calls) App DB connections: 1/11 Jetty threads: 5/50 (3 idle, 0 queued) (140 total active threads) Queries in flight: 0 (0 queued); postgres DB 2 connections: 0/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:07.264Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database 200 7ms (11 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (5 idle, 0 queued) (139 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:07.240Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/search 200 8ms (3 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (5 idle, 0 queued) (139 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:07.157Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/search 200 3ms (5 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (5 idle, 0 queued) (139 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:07.156Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/schemas 200 1ms (2 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (5 idle, 0 queued) (139 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:33:07.077Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dataset/query_metadata 200 1ms (2 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (5 idle, 0 queued) (139 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:32:27.412Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/36/card/39/query 202 [ASYNC: completed] 11ms (12 DB calls) App DB connections: 3/11 Jetty threads: 7/50 (2 idle, 0 queued) (141 total active threads) Queries in flight: 0 (0 queued); postgres DB 2 connections: 0/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:32:27.412Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/38/card/41/query 202 [ASYNC: completed] 11ms (12 DB calls) App DB connections: 3/11 Jetty threads: 7/50 (2 idle, 0 queued) (141 total active threads) Queries in flight: 0 (0 queued); postgres DB 2 connections: 2/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:32:27.412Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/37/card/40/query 202 [ASYNC: completed] 11ms (12 DB calls) App DB connections: 3/11 Jetty threads: 7/50 (2 idle, 0 queued) (141 total active threads) Queries in flight: 0 (0 queued); postgres DB 2 connections: 0/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:32:27.403Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/pulse/form_input 200 0ms (1 DB calls) App DB connections: 2/11 Jetty threads: 8/50 (5 idle, 0 queued) (138 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:32:27.364Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/dashboard/2/query_metadata 200 14ms (11 DB calls) App DB connections: 0/5 Jetty threads: 5/50 (5 idle, 0 queued) (138 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:32:27.360Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/dashboard/2 200 9ms (24 DB calls) App DB connections: 1/5 Jetty threads: 6/50 (5 idle, 0 queued) (138 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:32:25.888Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/search 200 3ms (4 DB calls) App DB connections: 0/5 Jetty threads: 5/50 (5 idle, 0 queued) (138 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:32:25.864Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/root/items 200 7ms (10 DB calls) App DB connections: 0/5 Jetty threads: 5/50 (5 idle, 0 queued) (138 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:32:25.862Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/root/items 200 5ms (3 DB calls) App DB connections: 0/5 Jetty threads: 6/50 (5 idle, 0 queued) (138 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:32:25.850Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPUT /api/card/38 200 26ms (52 DB calls) App DB connections: 0/5 Jetty threads: 5/50 (5 idle, 0 queued) (138 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:32:21.622Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPUT /api/user/1/modal/qbnewb 200 1ms (3 DB calls) App DB connections: 0/5 Jetty threads: 5/50 (5 idle, 0 queued) (138 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:32:19.730Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/card/38/query 202 [ASYNC: completed] 12ms (26 DB calls) App DB connections: 1/5 Jetty threads: 4/50 (5 idle, 0 queued) (138 total active threads) Queries in flight: 1 (0 queued); postgres DB 2 connections: 0/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:32:19.687Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection 200 3ms (4 DB calls) App DB connections: 0/5 Jetty threads: 5/50 (5 idle, 0 queued) (137 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:32:19.684Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/native-query-snippet 200 1ms (1 DB calls) App DB connections: 0/5 Jetty threads: 6/50 (5 idle, 0 queued) (137 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:32:19.682Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user-key-value/namespace/user_acknowledgement/key/turn_into_model_modal 204 0ms (1 DB calls) App DB connections: 0/5 Jetty threads: 6/50 (5 idle, 0 queued) (137 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:32:19.613Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/card/38/query_metadata 200 9ms (19 DB calls) App DB connections: 1/5 Jetty threads: 5/50 (5 idle, 0 queued) (137 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:32:19.586Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/card/38 200 6ms (14 DB calls) App DB connections: 0/5 Jetty threads: 5/50 (5 idle, 0 queued) (137 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:32:19.581Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/timeline 200 0ms (1 DB calls) App DB connections: 1/5 Jetty threads: 6/50 (5 idle, 0 queued) (137 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:32:02.619Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user/1 200 1ms (2 DB calls) App DB connections: 0/5 Jetty threads: 5/50 (5 idle, 0 queued) (137 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:32:02.617Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/revision 200 6ms (18 DB calls) App DB connections: 0/5 Jetty threads: 6/50 (5 idle, 0 queued) (137 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:53.230Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/36/card/39/query 202 [ASYNC: completed] 22ms (12 DB calls) App DB connections: 1/5 Jetty threads: 4/50 (5 idle, 0 queued) (137 total active threads) Queries in flight: 1 (0 queued); postgres DB 2 connections: 0/0 (3 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:53.226Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/37/card/40/query 202 [ASYNC: completed] 18ms (12 DB calls) App DB connections: 3/5 Jetty threads: 6/50 (0 idle, 0 queued) (133 total active threads) Queries in flight: 3 (0 queued); postgres DB 2 connections: 0/0 (2 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:53.226Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/38/card/41/query 202 [ASYNC: completed] 18ms (12 DB calls) App DB connections: 2/5 Jetty threads: 6/50 (0 idle, 0 queued) (133 total active threads) Queries in flight: 3 (0 queued); postgres DB 2 connections: 0/0 (1 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:53.226Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/35/card/38/query 202 [ASYNC: completed] 18ms (12 DB calls) App DB connections: 3/5 Jetty threads: 4/50 (1 idle, 0 queued) (133 total active threads) Queries in flight: 4 (0 queued); postgres DB 2 connections: 0/0 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:53.209Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/pulse/form_input 200 0ms (1 DB calls) App DB connections: 0/5 Jetty threads: 9/50 (1 idle, 0 queued) (127 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:53.169Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/dashboard/2/query_metadata 200 16ms (12 DB calls) App DB connections: 0/5 Jetty threads: 5/50 (1 idle, 0 queued) (127 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:53.163Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/dashboard/2 200 10ms (24 DB calls) App DB connections: 1/5 Jetty threads: 6/50 (1 idle, 0 queued) (127 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:51.624Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/root/items 200 9ms (12 DB calls) App DB connections: 0/5 Jetty threads: 5/50 (1 idle, 0 queued) (127 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:51.621Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/root/items 200 5ms (3 DB calls) App DB connections: 0/5 Jetty threads: 6/50 (0 idle, 0 queued) (127 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:51.617Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/root/dashboard-question-candidates 200 2ms (2 DB calls) App DB connections: 2/5 Jetty threads: 7/50 (0 idle, 0 queued) (127 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:51.616Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user-key-value/namespace/user_acknowledgement/key/events-menu 204 0ms (1 DB calls) App DB connections: 3/5 Jetty threads: 9/50 (0 idle, 0 queued) (127 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:51.616Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user-key-value/namespace/indicator-menu/key/collection-menu 204 0ms (1 DB calls) App DB connections: 2/5 Jetty threads: 9/50 (0 idle, 0 queued) (127 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:50.639Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2 200 1ms (1 DB calls) App DB connections: 0/5 Jetty threads: 6/50 (2 idle, 0 queued) (127 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:50.206Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/schema/public 200 2ms (2 DB calls) App DB connections: 0/5 Jetty threads: 5/50 (2 idle, 0 queued) (127 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:50.203Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database 200 1ms (2 DB calls) App DB connections: 0/5 Jetty threads: 5/50 (2 idle, 0 queued) (127 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:50.201Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/setting/version-info 204 0ms (0 DB calls) App DB connections: 0/5 Jetty threads: 6/50 (2 idle, 0 queued) (127 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:50.141Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/search 200 4ms (6 DB calls) App DB connections: 0/5 Jetty threads: 5/50 (2 idle, 0 queued) (127 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:50.138Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/schemas 200 1ms (2 DB calls) App DB connections: 0/5 Jetty threads: 6/50 (2 idle, 0 queued) (127 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:50.137Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/bookmark 200 1ms (1 DB calls) App DB connections: 0/5 Jetty threads: 7/50 (1 idle, 0 queued) (127 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:50.135Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/root 200 2ms (3 DB calls) App DB connections: 0/5 Jetty threads: 7/50 (0 idle, 0 queued) (127 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:50.134Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/trash 200 2ms (3 DB calls) App DB connections: 0/5 Jetty threads: 8/50 (1 idle, 0 queued) (125 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:50.134Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/tree 200 1ms (4 DB calls) App DB connections: 0/5 Jetty threads: 8/50 (1 idle, 0 queued) (125 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:50.134Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database 200 1ms (2 DB calls) App DB connections: 0/5 Jetty threads: 8/50 (1 idle, 0 queued) (125 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:50.102Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user/current 200 3ms (10 DB calls) App DB connections: 0/5 Jetty threads: 5/50 (2 idle, 0 queued) (124 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:50.058Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/session/properties 200 5ms (13 DB calls) App DB connections: 0/5 Jetty threads: 5/50 (2 idle, 0 queued) (124 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:48.016Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/healthcheck 200 5ms (1 DB calls) App DB connections: 0/5 Jetty threads: 5/50 (2 idle, 0 queued) (124 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:48.012Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/usage_info 200 2ms (3 DB calls) App DB connections: 0/5 Jetty threads: 6/50 (2 idle, 0 queued) (123 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:47.988Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/settings-available 200 1ms (1 DB calls) App DB connections: 0/5 Jetty threads: 6/50 (2 idle, 0 queued) (122 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:47.988Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2 200 1ms (1 DB calls) App DB connections: 0/5 Jetty threads: 6/50 (2 idle, 0 queued) (122 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:46.412Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database 200 2ms (2 DB calls) App DB connections: 0/5 Jetty threads: 5/50 (2 idle, 0 queued) (122 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:42.733Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/setting 200 8ms (16 DB calls) App DB connections: 0/5 Jetty threads: 5/50 (2 idle, 0 queued) (121 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:42.725Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user-key-value/namespace/user_acknowledgement/key/upsell-dev_instances 204 0ms (1 DB calls) App DB connections: 0/5 Jetty threads: 6/50 (1 idle, 0 queued) (121 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:31:16.452Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/pulse/form_input 200 1ms (1 DB calls) App DB connections: 0/5 Jetty threads: 5/50 (3 idle, 0 queued) (120 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:29:04.544Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/pulse 200 0ms (1 DB calls) App DB connections: 0/5 Jetty threads: 5/50 (3 idle, 0 queued) (127 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:29:04.543Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user/recipients 200 1ms (2 DB calls) App DB connections: 0/5 Jetty threads: 6/50 (2 idle, 0 queued) (126 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:29:04.543Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/pulse/form_input 200 1ms (1 DB calls) App DB connections: 1/5 Jetty threads: 6/50 (2 idle, 0 queued) (126 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:28:58.252Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/pulse/form_input 200 0ms (1 DB calls) App DB connections: 0/5 Jetty threads: 5/50 (5 idle, 0 queued) (126 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:27:13.091Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/pulse/form_input 200 1ms (1 DB calls) App DB connections: 0/6 Jetty threads: 5/50 (6 idle, 0 queued) (127 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    }
+  ],
+  "logs": [
+    {
+      "timestamp": "2025-11-28T16:41:23.397Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/bug-reporting/details 200 2ms (1 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (9 idle, 0 queued) (153 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:39:32.120Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/pulse 200 0ms (1 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (8 idle, 0 queued) (158 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:39:32.119Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user/recipients 200 1ms (2 DB calls) App DB connections: 0/11 Jetty threads: 7/50 (8 idle, 0 queued) (158 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:39:32.118Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/pulse/form_input 200 0ms (1 DB calls) App DB connections: 1/11 Jetty threads: 6/50 (8 idle, 0 queued) (158 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:39:27.030Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/pulse/form_input 200 1ms (1 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (8 idle, 0 queued) (158 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:39:08.930Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/37/card/40/query 202 [ASYNC: completed] 16ms (12 DB calls) App DB connections: 1/11 Jetty threads: 8/50 (0 idle, 0 queued) (151 total active threads) Queries in flight: 3 (0 queued); postgres DB 2 connections: 0/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:39:08.930Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/36/card/39/query 202 [ASYNC: completed] 16ms (11 DB calls) App DB connections: 4/11 Jetty threads: 4/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 3 (0 queued); postgres DB 2 connections: 0/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:39:08.930Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/39/card/42/query 202 [ASYNC: completed] 16ms (12 DB calls) App DB connections: 4/11 Jetty threads: 4/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 3 (0 queued); postgres DB 2 connections: 0/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:39:08.930Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/38/card/41/query 202 [ASYNC: completed] 16ms (12 DB calls) App DB connections: 0/11 Jetty threads: 8/50 (0 idle, 0 queued) (151 total active threads) Queries in flight: 3 (0 queued); postgres DB 2 connections: 0/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:39:08.914Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/pulse/form_input 200 0ms (1 DB calls) App DB connections: 0/11 Jetty threads: 9/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:39:08.873Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/dashboard/2/query_metadata 200 14ms (12 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:39:08.867Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/dashboard/2 200 9ms (24 DB calls) App DB connections: 1/11 Jetty threads: 6/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:57.239Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/root/items 200 8ms (10 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:57.235Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/root/items 200 5ms (3 DB calls) App DB connections: 1/11 Jetty threads: 6/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:57.232Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/root/dashboard-question-candidates 200 1ms (2 DB calls) App DB connections: 1/11 Jetty threads: 7/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:57.231Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user-key-value/namespace/indicator-menu/key/collection-menu 204 0ms (1 DB calls) App DB connections: 4/11 Jetty threads: 9/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:57.231Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user-key-value/namespace/user_acknowledgement/key/events-menu 204 0ms (1 DB calls) App DB connections: 4/11 Jetty threads: 9/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:46.582Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/search 200 4ms (6 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:43.809Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/activity/recents 200 4ms (9 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:35.280Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2 200 1ms (1 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:34.850Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/schema/public 200 2ms (2 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:34.847Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database 200 1ms (2 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:34.846Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/setting/version-info 204 0ms (0 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:34.788Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/search 200 3ms (4 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:34.786Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/schemas 200 1ms (2 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:34.785Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/root 200 2ms (3 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (1 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:34.783Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/bookmark 200 1ms (1 DB calls) App DB connections: 0/11 Jetty threads: 7/50 (0 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:34.783Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/trash 200 2ms (3 DB calls) App DB connections: 1/11 Jetty threads: 9/50 (0 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:34.782Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database 200 1ms (2 DB calls) App DB connections: 0/11 Jetty threads: 8/50 (2 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:34.782Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/tree 200 1ms (4 DB calls) App DB connections: 0/11 Jetty threads: 8/50 (2 idle, 0 queued) (151 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:34.751Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user/current 200 3ms (10 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (2 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:34.742Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/session/properties 200 5ms (13 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (2 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:28.843Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/healthcheck 200 5ms (1 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (2 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:28.839Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/usage_info 200 2ms (3 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (2 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:28.811Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/settings-available 200 1ms (1 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (2 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:28.810Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2 200 1ms (1 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (2 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:21.857Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database 200 1ms (2 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (2 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:11.627Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/setting 200 7ms (16 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (2 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:38:11.621Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user-key-value/namespace/user_acknowledgement/key/upsell-dev_instances 204 0ms (1 DB calls) App DB connections: 1/11 Jetty threads: 6/50 (2 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:37:19.381Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/36/card/39/query 202 [ASYNC: completed] 11ms (11 DB calls) App DB connections: 1/11 Jetty threads: 4/50 (3 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued); postgres DB 2 connections: 1/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:37:19.380Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/37/card/40/query 202 [ASYNC: completed] 13ms (11 DB calls) App DB connections: 1/11 Jetty threads: 4/50 (3 idle, 0 queued) (150 total active threads) Queries in flight: 2 (0 queued); postgres DB 2 connections: 2/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:37:19.378Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/38/card/41/query 202 [ASYNC: completed] 12ms (12 DB calls) App DB connections: 1/11 Jetty threads: 5/50 (2 idle, 0 queued) (150 total active threads) Queries in flight: 3 (0 queued); postgres DB 2 connections: 1/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:37:19.378Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/39/card/42/query 202 [ASYNC: completed] 12ms (12 DB calls) App DB connections: 1/11 Jetty threads: 7/50 (1 idle, 0 queued) (150 total active threads) Queries in flight: 2 (0 queued); postgres DB 2 connections: 0/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:37:19.368Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/pulse/form_input 200 0ms (1 DB calls) App DB connections: 0/11 Jetty threads: 8/50 (3 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:37:19.327Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/dashboard/2/query_metadata 200 17ms (12 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:37:19.321Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/dashboard/2 200 11ms (24 DB calls) App DB connections: 1/11 Jetty threads: 6/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:37:15.967Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/activity/popular_items 200 4ms (8 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (4 idle, 0 queued) (148 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:37:15.966Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/activity/recents 200 4ms (9 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (4 idle, 0 queued) (148 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:36:17.371Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/pulse/form_input 200 1ms (1 DB calls) App DB connections: 1/11 Jetty threads: 5/50 (6 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:55.944Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/search 200 3ms (5 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (4 idle, 0 queued) (154 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:54.104Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/search 200 6ms (9 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (4 idle, 0 queued) (154 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:53.717Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/search 200 15ms (13 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (4 idle, 0 queued) (154 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:52.753Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/activity/recents 200 4ms (9 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (4 idle, 0 queued) (154 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:46.136Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/activity/recents 200 4ms (9 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (4 idle, 0 queued) (154 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:10.612Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/39/card/42/query 202 [ASYNC: completed] 11ms (12 DB calls) App DB connections: 4/11 Jetty threads: 7/50 (1 idle, 0 queued) (154 total active threads) Queries in flight: 1 (0 queued); postgres DB 2 connections: 3/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:10.612Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/37/card/40/query 202 [ASYNC: completed] 11ms (12 DB calls) App DB connections: 4/11 Jetty threads: 7/50 (1 idle, 0 queued) (154 total active threads) Queries in flight: 1 (0 queued); postgres DB 2 connections: 0/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:10.612Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/36/card/39/query 202 [ASYNC: completed] 11ms (12 DB calls) App DB connections: 5/11 Jetty threads: 7/50 (1 idle, 0 queued) (154 total active threads) Queries in flight: 1 (0 queued); postgres DB 2 connections: 0/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:10.611Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mPOST /api/dashboard/2/dashcard/38/card/41/query 202 [ASYNC: completed] 10ms (12 DB calls) App DB connections: 2/11 Jetty threads: 5/50 (3 idle, 0 queued) (154 total active threads) Queries in flight: 3 (0 queued); postgres DB 2 connections: 0/4 (0 threads blocked) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:10.601Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/pulse/form_input 200 0ms (1 DB calls) App DB connections: 3/11 Jetty threads: 9/50 (4 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:10.562Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/dashboard/2/query_metadata 200 14ms (12 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (4 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:10.556Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/dashboard/2 200 9ms (24 DB calls) App DB connections: 1/11 Jetty threads: 6/50 (4 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:08.880Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/root/items 200 8ms (10 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (4 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:08.878Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/root/items 200 5ms (3 DB calls) App DB connections: 1/11 Jetty threads: 6/50 (4 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:08.874Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/root/dashboard-question-candidates 200 1ms (2 DB calls) App DB connections: 1/11 Jetty threads: 7/50 (4 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:08.873Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user-key-value/namespace/user_acknowledgement/key/events-menu 204 0ms (1 DB calls) App DB connections: 3/11 Jetty threads: 9/50 (4 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:08.873Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user-key-value/namespace/indicator-menu/key/collection-menu 204 0ms (1 DB calls) App DB connections: 3/11 Jetty threads: 9/50 (4 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:07.354Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2 200 1ms (1 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (4 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:06.917Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/schema/public 200 2ms (2 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (4 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:06.913Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database 200 1ms (2 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (4 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:06.912Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/setting/version-info 204 0ms (0 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (4 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:06.857Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/search 200 3ms (4 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (4 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:06.853Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/schemas 200 1ms (2 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (4 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:06.851Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/bookmark 200 1ms (1 DB calls) App DB connections: 0/11 Jetty threads: 7/50 (2 idle, 0 queued) (150 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:06.850Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/root 200 2ms (3 DB calls) App DB connections: 1/11 Jetty threads: 9/50 (3 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:06.850Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/trash 200 2ms (3 DB calls) App DB connections: 0/11 Jetty threads: 9/50 (3 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:06.850Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/collection/tree 200 2ms (4 DB calls) App DB connections: 1/11 Jetty threads: 9/50 (3 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:06.850Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database 200 1ms (2 DB calls) App DB connections: 0/11 Jetty threads: 8/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:06.821Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user/current 200 4ms (10 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:06.811Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/session/properties 200 5ms (13 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:05.155Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/healthcheck 200 5ms (1 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:05.152Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/usage_info 200 2ms (3 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:05.128Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/settings-available 200 1ms (1 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (4 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:05.127Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2 200 1ms (1 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (4 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:35:00.686Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database 200 2ms (2 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:57.339Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/schema/public 200 2ms (1 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:57.334Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database/2/schemas 200 3ms (2 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:54.013Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/cache 200 1ms (1 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:53.190Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/permissions/graph/group/2 200 4ms (3 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:53.190Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/permissions/graph/group/1 200 4ms (3 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:50.537Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user 200 2ms (5 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:50.535Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/permissions/membership 200 0ms (1 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:50.524Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/permissions/group 200 2ms (2 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:50.524Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user 200 2ms (2 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:49.773Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database 200 2ms (2 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (5 idle, 0 queued) (149 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:19.178Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/setting 200 8ms (16 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (4 idle, 0 queued) (147 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:19.177Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/search 200 3ms (4 DB calls) App DB connections: 1/11 Jetty threads: 6/50 (4 idle, 0 queued) (147 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:19.174Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user-key-value/namespace/user_acknowledgement/key/upsell-dev_instances 204 0ms (1 DB calls) App DB connections: 1/11 Jetty threads: 7/50 (4 idle, 0 queued) (147 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:19.172Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/database 200 2ms (2 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (4 idle, 0 queued) (147 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:19.136Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/user/current 200 3ms (10 DB calls) App DB connections: 0/11 Jetty threads: 6/50 (4 idle, 0 queued) (147 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    },
+    {
+      "timestamp": "2025-11-28T16:34:19.127Z",
+      "level": "DEBUG",
+      "fqns": "metabase.server.middleware.log",
+      "msg": "\u001b[32mGET /api/session/properties 200 5ms (13 DB calls) App DB connections: 0/11 Jetty threads: 5/50 (4 idle, 0 queued) (147 total active threads) Queries in flight: 0 (0 queued) {:metabase-user-id 1}\u001b[0m",
+      "exception": null,
+      "process_uuid": "a25921c0-7e5b-4614-aea3-75f5afa8cffa"
+    }
+  ],
+  "bugReportDetails": {
+    "metabase-info": {
+      "databases": [
+        "postgres",
+        "h2"
+      ],
+      "run-mode": "prod",
+      "plan-alias": "",
+      "version": {
+        "date": "2025-11-19",
+        "tag": "v0.57.3",
+        "hash": "6b828bd"
+      },
+      "settings": {
+        "report-timezone": null
+      },
+      "hosting-env": "unknown",
+      "application-database": "h2",
+      "application-database-details": {
+        "database": {
+          "name": "H2",
+          "version": "2.1.214 (2022-06-13)"
+        },
+        "jdbc-driver": {
+          "name": "H2 JDBC Driver",
+          "version": "2.1.214 (2022-06-13)"
+        }
+      }
+    },
+    "system-info": {
+      "file.encoding": "UTF-8",
+      "java.runtime.name": "OpenJDK Runtime Environment",
+      "java.runtime.version": "21.0.9+10-LTS",
+      "java.vendor": "Eclipse Adoptium",
+      "java.vendor.url": "https://adoptium.net/",
+      "java.version": "21.0.9",
+      "java.vm.name": "OpenJDK 64-Bit Server VM",
+      "java.vm.version": "21.0.9+10-LTS",
+      "os.name": "Linux",
+      "os.version": "5.15.133.1-microsoft-standard-WSL2",
+      "user.language": "en",
+      "user.timezone": "GMT"
+    }
+  }
+}
